@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.ipynb_checkpoints/
+Untitled.ipynb
+
+# Local datasets, weights, and generated artifacts.
+data/
+models/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.npy
+*.npz
+*.pt
+*.bin
+*.safetensors
+*.ckpt

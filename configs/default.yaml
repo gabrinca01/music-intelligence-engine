@@ -1,0 +1,30 @@
+# Paths are relative to the project root unless absolute.
+dataset:
+  manifest_path: data/manifests/local-sample.jsonl
+  audio_root: data/raw
+
+audio:
+  sample_rate: 24000
+  channels: mono
+  segment_duration_seconds: 5.0
+  segment_overlap_seconds: 0.0
+  incomplete_window: pad
+  min_duration_seconds: 1.0
+  max_duration_seconds: 900.0
+
+encoder:
+  name: m-a-p/MERT-v1-95M
+  revision: 12af15fef9d0ac838c3f475bfbbf26d2060dd4f5
+  trust_remote_code: true
+  pooling: mean_hidden_state
+  layer: H2
+  local_files_only: true
+
+runtime:
+  batch_size: 4
+  device: auto
+  seed: 42
+  log_level: INFO
+
+output:
+  directory: data/processed/embeddings/mert-v1-95m-h2
